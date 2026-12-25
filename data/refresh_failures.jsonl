@@ -1,2 +1,3 @@
 {"timestamp_utc": "2026-11-26T04:29:43+00:00", "error": "DataError: cpi_id HTTP 403; cpi_us ConnectionError; policy_us_lower ConnectionError; policy_us_upper ConnectionError; dollar ConnectionError"}
 {"timestamp_utc": "2026-12-24T03:30:12+00:00", "error": "DataError: policy_id DataError: bi_policy: HTTP 503"}
+{"timestamp_utc": "2026-12-25T03:14:21+00:00", "error": "DataError: policy_id DataError: bi_policy: HTTP 503"}
